@@ -1,7 +1,8 @@
 # worldmesh-gs
 
-Geometry-regularized 3DGS reconstruction — WorldMesh paper (Schneider & Dai, 2026),
-reconstruction stage only.
+Our attempt at recreating ; Geometry-regularized 3DGS reconstruction — WorldMesh paper (Schneider & Dai, 2026),
+
+currently reconstruction stage only.
 
 ---
 
