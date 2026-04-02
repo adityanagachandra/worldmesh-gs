@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "worldmesh-gs"
+version = "0.1.0"
+description = "Geometry-regularized 3D Gaussian Splatting (WorldMesh reconstruction stage)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.2.0",
+    "gsplat>=1.5.0,<1.6",
+    "kornia>=0.7.0",
+    "numpy>=1.24.0",
+    "plyfile>=1.0.0",
+    "pillow>=10.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0.0"]
+
+[project.scripts]
+wmgs-train = "worldmesh_gs.train:main"
+wmgs-init-pc = "worldmesh_gs.init_pointcloud:main"
+wmgs-infer = "worldmesh_gs.infer:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

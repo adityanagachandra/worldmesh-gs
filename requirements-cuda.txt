@@ -1,0 +1,20 @@
+# RTX 4090 (sm_89): use Python 3.10–3.12 and PyTorch with CUDA 12.x.
+#
+# --- Conda (recommended; keeps base env clean) ---
+#
+#   conda create -n worldmesh python=3.12 -y
+#   conda activate worldmesh
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+#   pip install -r requirements-cuda.txt
+#
+# --- Or pip-only (installs into whatever `pip` points at) ---
+#
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+#   pip install -r requirements-cuda.txt
+#
+# Optional: pin torch, e.g. torch==2.6.0+cu124 from the same index.
+#
+# Do not `pip uninstall pluggy` (or similar) from conda **base**: conda itself
+# needs pluggy/rich in base; removing them breaks `conda activate`.
+
+-e .[dev]

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.eggs/
+*.egg-info/
+dist/
+build/
+checkpoints/
+renders/
+data/synthetic/point_cloud.ply
+tests/_tmp_*/
+tests/_tiny.ply
+*.pt
